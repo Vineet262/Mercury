@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-primary: #00142F;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #0F294A;
+  --color-light-on-primary-container: #D5E3FF;
+  --color-light-secondary: #006D30;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #C5FFCA;
+  --color-light-on-secondary-container: #003916;
+  --color-light-tertiary: #230F00;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #402100;
+  --color-light-on-tertiary-container: #FFDCC0;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FAF9FC;
+  --color-light-on-background: #1B1B1E;
+  --color-light-surface: #FAF9FC;
+  --color-light-surface-dim: #DBD9DD;
+  --color-light-surface-bright: #FAF9FC;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F5F3F6;
+  --color-light-surface-container: #EFEDF1;
+  --color-light-surface-container-high: #E9E7EB;
+  --color-light-surface-container-highest: #E3E2E5;
+  --color-light-on-surface: #1B1B1E;
+  --color-light-surface-variant: #E0E2EB;
+  --color-light-on-surface-variant: #44474E;
+  --color-light-outline: #74777F;
+  --color-light-outline-variant: #C4C6CF;
+  --color-light-inverse-surface: #2F3033;
+  --color-light-inverse-on-surface: #F2F0F3;
+  --color-light-inverse-primary: #B0C8F1;
+  --color-light-scrim: #000000;
+
+  --font-display: "Wix Madefor Display", sans-serif;
+  --font-headline: "Wix Madefor Display", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 24px;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-headline);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Mercury Enterprises",
+  "description": "Mercury Enterprises in Temple Alwal, Secunderabad offers sales and services for lithium batteries, home UPS systems, generators, and solar energy solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
